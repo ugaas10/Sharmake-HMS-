@@ -1,0 +1,6 @@
+{
+  "name": "Home Management System",
+  "description": "Nidaamka maamulka guryaha (Villa, Apartment, Hotel) oo loogu talagalay kirada, dayactirka, kharashyada, iyo warbixinnada.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

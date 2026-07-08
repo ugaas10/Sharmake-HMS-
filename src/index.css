@@ -1,0 +1,305 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Global Dark Theme Overrides */
+.dark body,
+.dark #hms-root-layout {
+  background-color: #0b0f19 !important;
+  color: #cbd5e1 !important;
+}
+
+.dark header#app-header,
+.dark header {
+  background-color: #0f172a !important;
+  border-bottom-color: #1e293b !important;
+}
+
+.dark .bg-white {
+  background-color: #0f172a !important;
+}
+
+.dark .bg-slate-50 {
+  background-color: #0b0f19 !important;
+}
+
+.dark .bg-slate-50\/50 {
+  background-color: rgba(15, 23, 42, 0.4) !important;
+}
+
+/* Specific text color overrides */
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark .text-slate-950 {
+  color: #f1f5f9 !important;
+}
+
+.dark .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.dark .text-slate-400 {
+  color: #64748b !important;
+}
+
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-gray-700 {
+  color: #f1f5f9 !important;
+}
+
+.dark .text-gray-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-gray-500 {
+  color: #94a3b8 !important;
+}
+
+/* Border color overrides */
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-200\/60,
+.dark .border-slate-200\/80,
+.dark .border-slate-300 {
+  border-color: #1e293b !important;
+}
+
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300 {
+  border-color: #1e293b !important;
+}
+
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+
+/* Form element overrides */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+.dark select option {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .shadow-xs,
+.dark .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark .shadow-md {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Overrides for dynamic tables */
+.dark thead tr {
+  background-color: #1e293b !important;
+}
+
+.dark tbody tr:hover {
+  background-color: rgba(30, 41, 59, 0.5) !important;
+}
+
+/* Calendar view specific dark mode adjustments */
+.dark .bg-indigo-50 {
+  background-color: rgba(79, 70, 229, 0.1) !important;
+  color: #818cf8 !important;
+}
+
+/* High priority status indicators readability */
+.dark .bg-rose-50 {
+  background-color: rgba(244, 63, 94, 0.1) !important;
+  color: #fb7185 !important;
+}
+
+.dark .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+  color: #fbbf24 !important;
+}
+
+.dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  color: #34d399 !important;
+}
+
+/* Map display board dark mode overrides */
+.dark #grid-map-board {
+  border-color: #1e293b !important;
+}
+
+.dark #radar-monitor-panel {
+  background-color: #111827 !important;
+  border-color: #1e293b !important;
+}
+
+.dark #radar-monitor-panel button {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #cbd5e1 !important;
+}
+
+.dark #radar-monitor-panel button:hover {
+  background-color: #334155 !important;
+}
+
+.dark .p-1.5.bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+.dark #global-theme-toggle {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+.dark #global-theme-toggle:hover {
+  background-color: #334155 !important;
+}
+
+/* Toast styling override */
+.dark #toast-banner > div {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+/* Modal wrapper background override */
+.dark #role-confirmation-modal,
+.dark [id$="-modal"] {
+  background-color: #0f172a !important;
+  border-color: #1e293b !important;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+@media print {
+  /* Hide interactive, navigation and non-printable elements */
+  #app-header,
+  #app-sidebar,
+  #sidebar-backdrop,
+  #toast-banner,
+  button,
+  input,
+  select,
+  textarea,
+  .no-print,
+  .mobile-toggle,
+  [id^="btn-"],
+  [id$="-filter"],
+  [id$="-search-input"] {
+    display: none !important;
+  }
+
+  /* Reset layout constraints for print */
+  html, body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #hms-root-layout {
+    display: block !important;
+    background: none !important;
+    padding: 0 !important;
+  }
+
+  #main-content-area {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 20mm !important; /* Standard print margin */
+    display: block !important;
+  }
+
+  /* Professional report/page styling */
+  .bg-white {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: none !important;
+  }
+
+  /* Ensure page breaks are handled gracefully */
+  tr, 
+  .card, 
+  [id^="task-card-"],
+  #reports-financial-kpi > div,
+  #reports-charts-split > div,
+  table {
+    page-break-inside: avoid !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid !important;
+    color: #1e293b !important;
+  }
+
+  /* Make sure links are readable or hidden */
+  a {
+    text-decoration: underline !important;
+  }
+
+  /* Standard table styling for professional look */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  th, td {
+    border-bottom: 1px solid #cbd5e1 !important;
+    padding: 8px !important;
+  }
+
+  th {
+    background-color: #f1f5f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* When print preview is active, hide everything else and print only the sheet */
+  body:has(#print-preview-modal) #app-header,
+  body:has(#print-preview-modal) #app-sidebar,
+  body:has(#print-preview-modal) #reports-page,
+  body:has(#print-preview-modal) #toast-banner {
+    display: none !important;
+  }
+
+  body:has(#print-preview-modal) #print-preview-modal {
+    position: static !important;
+    display: block !important;
+    background: none !important;
+    padding: 0 !important;
+  }
+
+  body:has(#print-preview-modal) #print-preview-modal > div:last-child {
+    padding: 0 !important;
+    overflow: visible !important;
+    background: none !important;
+  }
+}
